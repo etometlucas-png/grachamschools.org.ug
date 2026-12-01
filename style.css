@@ -552,6 +552,251 @@
     margin-top: 0.15rem;
 }
 
+.fees-structure {
+    padding: 5.5rem 0 6rem;
+    background:
+        radial-gradient(circle at 90% 15%, rgba(185, 235, 207, 0.28), transparent 22rem),
+        #f4f8f5;
+}
+
+.fees-structure > .container {
+    max-width: 1080px;
+}
+
+.fees-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.fees-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: #08783e;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.fees-intro h2 {
+    color: #123b2a;
+    font-size: clamp(2.2rem, 4vw, 3.25rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+    margin: 0.55rem 0 0;
+}
+
+.fees-intro p {
+    color: #68766f;
+    margin: 0.7rem 0 0;
+}
+
+.fees-term {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: 0.5rem;
+    border: 1px solid #dcebe1;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #08783e;
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 0.7rem 1rem;
+}
+
+.fees-card {
+    overflow: hidden;
+    border: 1px solid #e1eae4;
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 20px 55px rgba(26, 65, 47, 0.09);
+}
+
+.fees-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: linear-gradient(115deg, #0b4931 0%, #08783e 100%);
+    color: #ffffff;
+    padding: 1.35rem 1.6rem;
+}
+
+.fees-card-header h3 {
+    font-size: 1.12rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.fees-card-header div > span {
+    display: block;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+}
+
+.fees-currency {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.fees-table-wrap {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+}
+
+.fees-table-wrap:focus-visible {
+    outline: 3px solid #08783e;
+    outline-offset: -3px;
+}
+
+.fees-table {
+    width: 100%;
+    min-width: 690px;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 0;
+}
+
+.fees-table th,
+.fees-table td {
+    padding: 0.95rem 1.35rem;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.fees-table thead th {
+    background: #f7faf8;
+    color: #68766f;
+    font-size: 0.73rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.fees-table thead th:not(:first-child),
+.fees-table tbody td {
+    text-align: right;
+}
+
+.fees-table tbody th {
+    color: #123b2a;
+    font-size: 0.96rem;
+    font-weight: 800;
+    text-align: left;
+}
+
+.fees-table tbody td {
+    color: #53645a;
+    font-size: 0.92rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.fees-table thead th:last-child,
+.fees-table tbody .fees-total-cell {
+    background: #f1f8f3;
+}
+
+.fees-table tbody .fees-total-cell strong {
+    color: #08783e;
+    font-weight: 800;
+}
+
+.fees-table tbody tr:last-child th,
+.fees-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.fees-table tbody tr:hover th,
+.fees-table tbody tr:hover td {
+    background-color: #f8fbf9;
+}
+
+.fees-table tbody tr:hover .fees-total-cell {
+    background-color: #e8f4ec;
+}
+
+.fees-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid #e8eee9;
+    background: #fbfcfb;
+    color: #68766f;
+    font-size: 0.82rem;
+    padding: 1rem 1.35rem;
+}
+
+.fees-card-footer > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.fees-card-footer > span i {
+    color: #08783e;
+}
+
+.fees-card-footer a {
+    color: #08783e;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.fees-card-footer a:hover,
+.fees-card-footer a:focus-visible {
+    color: #075d32;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 767.98px) {
+    .fees-structure {
+        padding: 4rem 0;
+    }
+
+    .fees-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .fees-table {
+        min-width: 650px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .fees-card {
+        border-radius: 18px;
+    }
+
+    .fees-card-header {
+        padding: 1.1rem 1.15rem;
+    }
+
+    .fees-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 1rem 1.15rem;
+    }
+}
+
 @media (max-width: 991.98px) {
     .school-hero,
     .hero-content {
@@ -1107,6 +1352,133 @@
     margin: 0;
 }
 
+.headteacher-message {
+    overflow: hidden;
+    padding: clamp(4rem, 8vw, 7rem) 0;
+    background:
+        radial-gradient(circle at 8% 12%, rgba(185, 235, 207, 0.28), transparent 22rem),
+        #f4f8f5;
+}
+
+.headteacher-message-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    max-width: 1160px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid #e8eee9;
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow: 0 24px 70px rgba(26, 65, 47, 0.1);
+}
+
+.headteacher-message-photo {
+    position: relative;
+    min-height: 560px;
+    overflow: hidden;
+    background: #0c4932;
+}
+
+.headteacher-message-photo > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+.headteacher-message-badge {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    left: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
+    background: rgba(8, 39, 28, 0.88);
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0.9rem 1rem;
+    backdrop-filter: blur(8px);
+}
+
+.headteacher-message-badge i {
+    color: #ffe36e;
+    font-size: 1.1rem;
+}
+
+.headteacher-message-copy {
+    align-self: center;
+    padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.headteacher-message-copy .about-section-label {
+    gap: 0.6rem;
+    letter-spacing: 0.09em;
+}
+
+.headteacher-message-copy h2 {
+    color: #123b2a;
+    font-size: clamp(2rem, 3.5vw, 3.05rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+    margin: 1rem 0 1.35rem;
+}
+
+.headteacher-message-copy > p {
+    color: #5d6d64;
+    font-size: 0.98rem;
+    line-height: 1.8;
+    margin: 0 0 1rem;
+}
+
+.headteacher-message-copy > p:last-of-type {
+    margin-bottom: 1.7rem;
+}
+
+.headteacher-message-signoff {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    border-top: 1px solid #e8eee9;
+    padding-top: 1.3rem;
+}
+
+.headteacher-signoff-icon {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: #e2f4e9;
+    color: #08783e;
+    font-size: 1.25rem;
+}
+
+.headteacher-message-signoff strong,
+.headteacher-message-signoff div > span {
+    display: block;
+}
+
+.headteacher-message-signoff strong {
+    color: #123b2a;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.headteacher-message-signoff div > span {
+    color: #68766f;
+    font-size: 0.85rem;
+    margin-top: 0.15rem;
+}
+
 .about-contact {
     padding: 4rem 0;
     background: #ffffff;
@@ -1197,6 +1569,23 @@
 
     .about-value-card {
         min-height: 0;
+    }
+
+    .headteacher-message {
+        padding: 4rem 0;
+    }
+
+    .headteacher-message-card {
+        grid-template-columns: 1fr;
+        border-radius: 22px;
+    }
+
+    .headteacher-message-photo {
+        min-height: 380px;
+    }
+
+    .headteacher-message-copy {
+        padding: 2rem clamp(1.4rem, 6vw, 2.5rem) 2.5rem;
     }
 
     .about-contact {
@@ -2023,4 +2412,7 @@
     display: flex;
     gap: 1.5cm;
 
+}
+.info{
+    padding: 10px;
 }
