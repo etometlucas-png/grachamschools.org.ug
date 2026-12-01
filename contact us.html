@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Gracham Infant School</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="motion.css">
+    <script src="animations.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg site-navbar sticky-top" aria-label="Primary navigation">
+        <div class="container navbar-inner">
+            <a class="navbar-brand" href="index.html" aria-label="Gracham Infant School home">
+                <img src="assets/images/gracham-logo.jpeg" alt="Gracham Infant School">
+                <span class="brand-copy">
+                    <span class="brand-name">Gracham Infant School</span>
+                    <span class="brand-slogan">"Strive for Victory"</span>
+                </span>
+            </a>
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-lg offcanvas-end" tabindex="-1" id="mobileMenu"
+                aria-labelledby="mobileMenuTitle">
+                <div class="offcanvas-header">
+                    <h2 class="offcanvas-title mobile-menu-title fs-5" id="mobileMenuTitle">Gracham Infant School</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-lg-auto nav-menu gap-lg-1">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="About Us.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact us.html" aria-current="page">Contact</a></li>
+                    </ul>
+                    <a class="apply-link" href="Apply Online.html">Apply Online</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="contact-page">
+        <section class="contact-hero">
+            <div class="container contact-intro">
+                <span class="contact-eyebrow"><i class="bi bi-chat-dots"></i> Get in touch</span>
+                <h1>We’re here to help.</h1>
+                <p>Have a question about Gracham Infant School? Send us a message or reach out through one of our contact channels.</p>
+            </div>
+            <div class="container contact-layout">
+                <div class="contact-form-card">
+                    <div class="contact-card-heading">
+                        <span class="contact-icon"><i class="bi bi-envelope-paper"></i></span>
+                        <div><h2>Send us a message</h2><p>We’ll help direct your enquiry to the right place.</p></div>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Your name</label>
+                            <input class="form-control" id="contactName" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Namusoke" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email address</label>
+                            <input class="form-control" id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">How can we help?</label>
+                            <textarea class="form-control" id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button class="contact-submit" type="submit">Continue to email <i class="bi bi-arrow-up-right"></i></button>
+                        <p class="contact-form-note"><i class="bi bi-info-circle"></i> Your email app will open with your message ready to send.</p>
+                    </form>
+                </div>
+                <aside class="contact-details-card" aria-label="School contact details">
+                    <span class="contact-details-kicker">Contact details</span>
+                    <h2>We’d love to hear from you.</h2>
+                    <p>Choose the contact option that works best for you.</p>
+                    <a class="contact-detail" href="https://wa.me/256764689999" target="_blank" rel="noopener noreferrer">
+                        <span><i class="bi bi-whatsapp"></i></span>
+                        <span><small>WhatsApp</small><strong>+256 764 689999</strong></span>
+                        <i class="bi bi-arrow-up-right detail-arrow"></i>
+                    </a>
+                    <a class="contact-detail" href="tel:0200999985">
+                        <span><i class="bi bi-telephone"></i></span>
+                        <span><small>Telephone</small><strong>0200 999985</strong></span>
+                        <i class="bi bi-arrow-up-right detail-arrow"></i>
+                    </a>
+                    <a class="contact-detail" href="mailto:grachamips@gmail.com">
+                        <span><i class="bi bi-envelope"></i></span>
+                        <span><small>Email</small><strong>grachamips@gmail.com</strong></span>
+                        <i class="bi bi-arrow-up-right detail-arrow"></i>
+                    </a>
+                    <div class="contact-location">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span><small>Find us</small><strong>Namugono, Nabusugwe<br>Kampala, Uganda</strong><small>P.O. Box 147818</small></span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="contact-faq">
+            <div class="container">
+                <div class="contact-faq-heading">
+                    <span class="contact-section-label">Helpful information</span>
+                    <h2>Frequently asked questions</h2>
+                    <p>Here are answers to some common questions from families.</p>
+                </div>
+                <div class="contact-faq-grid">
+                    <details class="contact-faq-item">
+                        <summary>How can I find out about school fees?</summary>
+                        <p>Please contact the school directly for current fee information and payment guidance.</p>
+                    </details>
+                    <details class="contact-faq-item">
+                        <summary>How are report cards and school updates shared?</summary>
+                        <p>Report cards and assessments are shared through the pupil website weekly. Day-to-day updates are shared through the school blog and parent WhatsApp group.</p>
+                    </details>
+                    <details class="contact-faq-item">
+                        <summary>What meals are served during the school day?</summary>
+                        <p>Breakfast is served at 10:00 a.m., lunch at 1:00 p.m. and evening tea at 4:00 p.m.</p>
+                    </details>
+                    <details class="contact-faq-item">
+                        <summary>When are parent meetings held?</summary>
+                        <p>The school holds its Annual General Meeting during the second term of each academic year.</p>
+                    </details>
+                    <details class="contact-faq-item">
+                        <summary>How does the school address behaviour concerns?</summary>
+                        <p>Behaviour concerns are discussed with parents and the school’s disciplinary committee to agree on an appropriate response.</p>
+                    </details>
+                    <details class="contact-faq-item">
+                        <summary>Who should I contact about an academic or welfare concern?</summary>
+                        <p>Please contact the school by phone or email, or use the parent WhatsApp group. The school can direct your concern to the appropriate person.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="school-footer">
+        <div class="container">
+            <div class="footer-cta">
+                <div>
+                    <span>Admissions are open</span>
+                    <h2>Ready to give your child a great beginning?</h2>
+                </div>
+                <a href="contact us.html">Start an enquiry <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="row footer-main">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+                        <img src="assets/images/gracham-logo.jpeg" alt="Gracham Infant School">
+                        <div><strong>Gracham Infant School</strong><span>"Strive for Victory"</span></div>
+                    </div>
+                    <p>Building confident, caring and capable learners for a bright future.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="About Us.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact us.html">Contact</a>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3>Contact</h3>
+                    <a href="tel:+256764689999">+256 764 689999</a>
+                    <a href="mailto:grachamips@gmail.com">grachamips@gmail.com</a>
+                    <span>P.O. Box 147818, Kampala</span>
+                </div>
+                <div class="col-lg-2 mt-4 mt-lg-0">
+                    <h3>Follow</h3>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Gracham Infant School. All rights reserved.</span>
+                <div><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const formData = new FormData(event.currentTarget);
+            const name = formData.get("name");
+            const email = formData.get("email");
+            const message = formData.get("message");
+            const subject = encodeURIComponent("Website enquiry from " + name);
+            const body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + message);
+
+            window.location.href = "mailto:grachamips@gmail.com?subject=" + subject + "&body=" + body;
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

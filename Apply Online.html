@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Online - Gracham Infant School</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="application.css">
+    <link rel="stylesheet" href="motion.css">
+    <script src="animations.js" defer></script>
+</head>
+
+<body>
+    <header class="admission-header">
+        <div class="container admission-header-inner">
+            <a class="admission-brand" href="index.html" aria-label="Gracham Infant School home">
+                <img src="assets/images/gracham-logo.jpeg" alt="">
+                <span><strong>Gracham Infant School</strong><small>"Strive for Victory"</small></span>
+            </a>
+            <a class="admission-home-link" href="index.html"><i class="bi bi-arrow-left"></i> Back to website</a>
+        </div>
+    </header>
+
+    <main class="admissions-page">
+        <section class="admission-hero">
+            <div class="container admission-intro">
+                <span class="admission-eyebrow"><i class="bi bi-mortarboard"></i> Admissions enquiry</span>
+                <h1>Take the first step<br><span>toward a bright future.</span></h1>
+                <p>Share a few details with us and our team will follow up with information about the next steps for your child.</p>
+            </div>
+        </section>
+
+        <section class="admission-content">
+            <div class="container admission-layout">
+                <div class="admission-form-card">
+                    <div class="admission-form-heading">
+                        <span class="admission-form-icon"><i class="bi bi-pencil-square"></i></span>
+                        <div>
+                            <h2>Student application enquiry</h2>
+                            <p>Fields marked <span aria-hidden="true">*</span> are required.</p>
+                        </div>
+                    </div>
+
+                    <form id="admissionForm" class="admission-form">
+                        <fieldset class="application-form-section">
+                            <legend><span>01</span> Student details</legend>
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <label for="studentName" class="form-label">Student’s full name <span>*</span></label>
+                                    <input class="form-control" id="studentName" name="student_name" type="text" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="studentDob" class="form-label">Date of birth <span>*</span></label>
+                                    <input class="form-control" id="studentDob" name="student_dob" type="date" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="classLevel" class="form-label">Class or level applying for <span>*</span></label>
+                                    <input class="form-control" id="classLevel" name="class_level" type="text"
+                                        placeholder="e.g. Nursery or Primary 1" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="startDate" class="form-label">Preferred start date <span class="optional-label">(optional)</span></label>
+                                    <input class="form-control" id="startDate" name="preferred_start_date" type="date">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="previousSchool" class="form-label">Previous school <span class="optional-label">(optional)</span></label>
+                                    <input class="form-control" id="previousSchool" name="previous_school" type="text">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="application-form-section">
+                            <legend><span>02</span> Parent or guardian</legend>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="guardianName" class="form-label">Full name <span>*</span></label>
+                                    <input class="form-control" id="guardianName" name="guardian_name" type="text"
+                                        autocomplete="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="relationship" class="form-label">Relationship to student</label>
+                                    <input class="form-control" id="relationship" name="relationship" type="text"
+                                        placeholder="e.g. Parent or guardian">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="guardianPhone" class="form-label">Phone number <span>*</span></label>
+                                    <input class="form-control" id="guardianPhone" name="guardian_phone" type="tel"
+                                        autocomplete="tel" placeholder="+256" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="guardianEmail" class="form-label">Email address <span>*</span></label>
+                                    <input class="form-control" id="guardianEmail" name="guardian_email" type="email"
+                                        autocomplete="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="homeAddress" class="form-label">Home address or area</label>
+                                    <input class="form-control" id="homeAddress" name="home_address" type="text"
+                                        autocomplete="street-address">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="application-form-section">
+                            <legend><span>03</span> Anything else?</legend>
+                            <label for="additionalInfo" class="form-label">Additional information <span class="optional-label">(optional)</span></label>
+                            <textarea class="form-control" id="additionalInfo" name="additional_info" rows="4"
+                                maxlength="1000" placeholder="Tell us anything else relevant to your enquiry."></textarea>
+                            <p class="admission-privacy-note"><i class="bi bi-shield-check"></i> Please do not include sensitive medical information here. Contact the school directly if you need to discuss support needs.</p>
+                        </fieldset>
+
+                        <label class="admission-consent">
+                            <input type="checkbox" name="email_confirmation" required>
+                            <span>I understand this will open my email app so I can review and send my enquiry. <span aria-hidden="true">*</span></span>
+                        </label>
+
+                        <button class="admission-submit" type="submit">Prepare application email <i class="bi bi-arrow-right"></i></button>
+                        <p class="admission-submit-note">Your details are not submitted or stored on this website.</p>
+                    </form>
+                </div>
+
+                <aside class="admission-support">
+                    <span class="support-label">What happens next?</span>
+                    <h2>A simple start to your enquiry.</h2>
+                    <ol class="admission-steps">
+                        <li><span>1</span><div><strong>Complete the form</strong><small>Share student and parent or guardian details.</small></div></li>
+                        <li><span>2</span><div><strong>Review your email</strong><small>Your email app opens with the information ready to check.</small></div></li>
+                        <li><span>3</span><div><strong>Send it to the school</strong><small>We’ll follow up with information about the admissions process.</small></div></li>
+                    </ol>
+                    <div class="admission-docs-note">
+                        <i class="bi bi-info-circle"></i>
+                        <p>This is an initial enquiry, not a confirmed enrolment. The school will advise you about any supporting documents needed.</p>
+                    </div>
+                    <div class="admission-contact">
+                        <strong>Need help?</strong>
+                        <a href="tel:+256764689999"><i class="bi bi-telephone"></i> +256 764 689999</a>
+                        <a href="mailto:grachamips@gmail.com"><i class="bi bi-envelope"></i> grachamips@gmail.com</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="admission-footer">
+        <div class="container">
+            <span>© 2026 Gracham Infant School</span>
+            <a href="index.html">Return to home</a>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("admissionForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const formData = new FormData(event.currentTarget);
+            const fields = [
+                ["Student name", "student_name"],
+                ["Date of birth", "student_dob"],
+                ["Class or level", "class_level"],
+                ["Preferred start date", "preferred_start_date"],
+                ["Previous school", "previous_school"],
+                ["Parent or guardian", "guardian_name"],
+                ["Relationship", "relationship"],
+                ["Phone", "guardian_phone"],
+                ["Email", "guardian_email"],
+                ["Home address or area", "home_address"],
+                ["Additional information", "additional_info"]
+            ];
+            const body = fields
+                .map(([label, key]) => `${label}: ${formData.get(key) || "Not provided"}`)
+                .join("\n");
+            const subject = encodeURIComponent("Admission enquiry for " + formData.get("student_name"));
+
+            window.location.href = "mailto:grachamips@gmail.com?subject=" + subject + "&body=" + encodeURIComponent(body);
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
