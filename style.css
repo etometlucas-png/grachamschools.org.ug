@@ -1141,7 +1141,7 @@
     position: absolute;
     inset: 0;
     object-fit: cover;
-    object-position: center;
+    object-position: center 35%;
 }
 
 .headteacher-message-badge {
@@ -1336,6 +1336,7 @@
     }
 
     .headteacher-message-photo {
+        aspect-ratio: 4 / 5;
         min-height: 380px;
     }
 
@@ -2013,7 +2014,14 @@
     align-items: flex-start;
     gap: 0.8rem;
     border-top: 1px solid #dfe9e2;
+    color: inherit;
     padding-top: 1.15rem;
+    text-decoration: none;
+}
+
+.contact-location:hover strong,
+.contact-location:focus-visible strong {
+    color: #08783e;
 }
 
 .contact-location > i {
